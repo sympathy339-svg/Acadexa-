@@ -1,0 +1,2 @@
+# Acadexa-
+School management website 
